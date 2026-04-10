@@ -1,6 +1,6 @@
 **Authors:** Kenyta Blount, Mariem Mohamed, Ryan Siebert-Ngo, Ibrahima Wann, Michael Hollingsworth, Fred Terlin, Augustine Kpewa
 
-# Garden Assistant User Manual
+# Home
 
 ## Introduction
 The Garden Assistant app helps users manage their plants, track care tasks, and receive recommendations based on their gardening zone.
