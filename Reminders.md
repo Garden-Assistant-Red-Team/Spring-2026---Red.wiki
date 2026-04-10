@@ -7,7 +7,7 @@ Reminders are used in the Garden Assistant to help schedule and manage time with
 
 **Step 1: Navigate to the Reminders page.**
 
-The page can be accessed by going into the menu bar and selecting "Reminders" inside of the "Tools" section.
+The Reminders page can be accessed by going into the menu bar, and selecting "Reminders" inside of the "Tools" section.
 
 <img width="265" height="545" alt="remindersGuide_step1" src="https://github.com/user-attachments/assets/13bef5d5-7531-49fc-8f83-c19186084c9c" />
 
