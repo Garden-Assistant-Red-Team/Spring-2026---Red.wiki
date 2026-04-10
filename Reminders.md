@@ -17,7 +17,7 @@ The Reminders page can be accessed by going into the menu bar, and selecting "Re
 
 # **Step 2: Select a plant from your garden**
 
-To create a reminder, a plant must be first selected from the garden. Plants can be selected and have different options set in the reminder, especially with the type.
+To create a reminder, a plant must be first selected from the garden. Plants can be selected in the drop box and may also have a title set for the reminder. Titles can help with remembering the summarizing the purpose of a reminder.
 
 <img width="410" height="236" alt="remindersGuide_step2" src="https://github.com/user-attachments/assets/919db359-47af-4a97-8c4a-6b49de0c56f2" />
 
