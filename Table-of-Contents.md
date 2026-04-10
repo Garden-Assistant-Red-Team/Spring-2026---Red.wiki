@@ -1,5 +1,3 @@
-# Table of Contents
-
 - [Home](Home)
 - [References](References)
 - [Glossary](Glossary)
