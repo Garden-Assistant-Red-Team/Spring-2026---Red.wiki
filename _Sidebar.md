@@ -5,5 +5,5 @@
 - [Glossary & Definitions](Glossary-&-Definitions)
 - [References](References)
 - [Add Plant](Add-Plant)
-- [Reminders](Reminders)
+- [How to set Reminders](Reminders)
 - [Profile](Profile)
