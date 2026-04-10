@@ -1,3 +1,5 @@
+Author: Mariem Mohamed
+
 # How To Create An Account
 
 1. Locate the "Get Started" button or the "Sign Up" button and click on it.
