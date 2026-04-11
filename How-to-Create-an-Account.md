@@ -1,4 +1,4 @@
-Author: Mariem Mohamed
+**Authors:** Mariem Mohamed
 
 # How to Create an Account
 
