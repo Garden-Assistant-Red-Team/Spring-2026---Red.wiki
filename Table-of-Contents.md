@@ -7,3 +7,4 @@
 - [How to Set Reminders](Reminders)
 - [How to Turn on Auto Weather Care](How-to-Turn-on-Auto-Weather-Care)
 - [Profile Settings](Profile)
+- [How to Use Plant Dictionary](How-to-use-Plant-Dictionary)
