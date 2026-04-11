@@ -1,4 +1,4 @@
-**Authors:** Fred Terling
+**Author(s):** Fred Terling
 
 # Glossary & Definitions
 
