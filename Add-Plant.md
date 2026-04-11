@@ -1,6 +1,6 @@
 **Authors:** Kenyta Blount
 
-#How to Add a Plant
+# How to Add a Plant
 1. Go to Search
 2. Find your plant
 2. Click "Add Plant"
