@@ -4,11 +4,11 @@
 - [Table of Contents](Table-of-Contents)
 
 ## Features
-- [How to Create an Account]()
-- [How to Log In](url)
+- [How to Create an Account](How to Create an Account)
+- [How to Log In](How to Log In)
 - [How to add a plant](Add-Plant)
 - [How to set reminders](Reminders)
-- [How to Turn on Auto Weather Care](url)
+- [How to Turn on Auto Weather Care](How to Turn on Auto Weather Care)
 - [Profile Settings](Profile)
 
 ## Info
