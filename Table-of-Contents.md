@@ -1,6 +1,6 @@
 - [Home](Home)
 - [References](References)
-- [Glossary](Glossary)
+- [Glossary & Definitions](Glossary & Definitions)
 - [How to Add a Plant](Add-Plant)
 - [How to Set Reminders](Reminders)
 - [Profile Settings](Profile)
