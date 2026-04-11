@@ -1,4 +1,4 @@
-**Author:** Kenyta Blount
+**Author(s):** Kenyta Blount
 1. Click on settings in the side taskbar.
 
 <img width="309" height="552" alt="Screenshot 2026-04-10 210913" src="https://github.com/user-attachments/assets/b5b73c03-4c6f-4c6e-8ce1-06ac9e9050ab" />
