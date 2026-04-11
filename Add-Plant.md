@@ -1,4 +1,4 @@
-**Authors:** Kenyta Blount
+**Author(s):** Kenyta Blount
 
 # How to Add a Plant
 1. Go to Search
