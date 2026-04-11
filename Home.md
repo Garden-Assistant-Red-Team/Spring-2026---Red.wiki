@@ -1,4 +1,4 @@
-**Authors:** Kenyta Blount, Mariem Mohamed, Ryan Siebert-Ngo, Ibrahima Wann, Michael Hollingsworth, Fred Terlin, Augustine Kpewa
+**Authors:** Kenyta Blount, Mariem Mohamed, Ryan Siebert-Ngo, Ibrahima Wann, Michael Hollingsworth, Fred Terling, Augustine Kpewa
 
 
 ## Introduction
