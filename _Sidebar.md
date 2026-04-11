@@ -9,7 +9,7 @@
 - [How to add a plant](Add-Plant)
 - [How to set reminders](Reminders)
 - [How to Turn on Auto Weather Care](How-to-Turn-on-Auto-Weather-Care)
-- [How to edit Profile Details](Profile)
+- [How to edit Profile Details](Editiing your Profile)
 
 ## Info
 - [Glossary & Definitions](Glossary-&-Definitions)
