@@ -1,4 +1,4 @@
-Author: Mariem Mohamed
+**Author(s):** Mariem Mohamed
 
 
 # How to Log In
