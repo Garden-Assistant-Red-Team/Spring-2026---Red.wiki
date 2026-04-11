@@ -10,7 +10,7 @@
 - [How to set reminders](Reminders)
 - [How to Turn on Auto Weather Care](How-to-Turn-on-Auto-Weather-Care)
 - [How to edit Profile Details](Profile)
-- [How to add a care task]
+- [How to add a care task](How-to-add-a-care-task)
 
 ## Info
 - [Glossary & Definitions](Glossary-&-Definitions)
