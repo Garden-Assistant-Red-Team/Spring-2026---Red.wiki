@@ -108,11 +108,6 @@ A specific operational state of the system, such as authenticated mode or mainte
 **Automated Background Process**  
 A system operation that runs automatically without user interaction, such as scheduled weather checks.
 
-**Administrator (Admin)**  
-A privileged user with elevated permissions to manage system-level data, such as updating the plant catalog and maintaining application integrity.
-
-**User Role**  
-A classification that defines the level of access and permissions assigned to a user, such as a standard user or administrator.
 
 ---
 
